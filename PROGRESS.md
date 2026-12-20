@@ -15,3 +15,4 @@ This file helps me track my assignments and see which ones I have completed.
 |Build a Kitchen Inventory Tracker|Workshop|Completed|
 |Build an Apply Discount Function|Lab|Completed|
 |Build a Caesar Cipher|Workshop|Completed|
+|Build an RPG Character|Lab|In Progress|
