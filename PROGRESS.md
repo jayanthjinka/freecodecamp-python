@@ -11,4 +11,4 @@ This file helps me track my assignments and see which ones I have completed.
 |Build an Employee Profile Validator|Workshop|Completed|
 |Build a Bill Splitter|Workshop|Completed|
 |Build a Movie Ticket Booking Calculator|Workshop|Completed|
-|Build a Travel Weather Planner|Lab|In Progress|
+|Build a Travel Weather Planner|Lab|Completed|
