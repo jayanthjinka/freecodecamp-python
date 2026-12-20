@@ -13,4 +13,4 @@ This file helps me track my assignments and see which ones I have completed.
 |Build a Movie Ticket Booking Calculator|Workshop|Completed|
 |Build a Travel Weather Planner|Lab|Completed|
 |Build a Kitchen Inventory Tracker|Workshop|Completed|
-|Build an Apply Discount Function|Lab|In Progress|
+|Build an Apply Discount Function|Lab|Completed|
