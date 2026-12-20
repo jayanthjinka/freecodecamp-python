@@ -14,4 +14,4 @@ This file helps me track my assignments and see which ones I have completed.
 |Build a Travel Weather Planner|Lab|Completed|
 |Build a Kitchen Inventory Tracker|Workshop|Completed|
 |Build an Apply Discount Function|Lab|Completed|
-|Build a Caesar Cipher|Workshop|In Progress|
+|Build a Caesar Cipher|Workshop|Completed|
