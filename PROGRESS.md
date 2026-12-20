@@ -12,4 +12,4 @@ This file helps me track my assignments and see which ones I have completed.
 |Build a Bill Splitter|Workshop|Completed|
 |Build a Movie Ticket Booking Calculator|Workshop|Completed|
 |Build a Travel Weather Planner|Lab|Completed|
-|Build a Kitchen Inventory Tracker|Workshop|In Progress|
+|Build a Kitchen Inventory Tracker|Workshop|Completed|
