@@ -17,4 +17,4 @@ This file helps me track my assignments and see which ones I have completed.
 |Build a Caesar Cipher|Workshop|Completed|
 |Build an RPG Character|Lab|Completed|
 |Build a PIN Extractor|Workshop|Completed|
-|Build a Number Pattern Generator|Lab|In Progress|
+|Build a Number Pattern Generator|Lab|Completed|
