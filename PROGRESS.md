@@ -19,4 +19,4 @@ This file helps me track my assignments and see which ones I have completed.
 |Build a PIN Extractor|Workshop|Completed|
 |Build a Number Pattern Generator|Lab|Completed|
 |Build a Medical Data Validator|Workshop|Completed|
-|Build a User Configuration Manager|Lab|In Progress|
+|Build a User Configuration Manager|Lab|Completed|
