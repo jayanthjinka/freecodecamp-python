@@ -18,3 +18,4 @@ This file helps me track my assignments and see which ones I have completed.
 |Build an RPG Character|Lab|Completed|
 |Build a PIN Extractor|Workshop|Completed|
 |Build a Number Pattern Generator|Lab|Completed|
+|Build a Medical Data Validator|Workshop|In Progress|
